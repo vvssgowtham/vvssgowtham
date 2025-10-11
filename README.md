@@ -1,46 +1,34 @@
-### Hi there, I'm Gowtham 👋
+# 👋 Hi, I'm Gowtham Korupolu  
 
-I'm a passionate backend developer and an undergraduate student with a focus on building robust and scalable web applications. My journey into tech began with a fascination for server-side logic, and now I enjoy designing efficient REST APIs, managing databases, and bringing complex ideas to life.
-
-I love working on projects that challenge me and I'm always eager to learn new technologies and contribute to the open-source community.
-
----
-
-### 🚀 What I'm Currently Focused On
-
-* 🌱 I’m currently diving deeper into **Docker** and cloud deployment on **AWS**.
-* 👯 I’m looking to collaborate on open-source projects related to **Node.js or Java**.
-* 💬 Ask me about anything related to **Express.js, Next.js, and database design**.
-* 📫 How to reach me: **vvss.gowtham@gmail.com** or connect with me on LinkedIn!
+🎯 **Aspiring Software Developer** passionate about building reliable backend systems and exploring new technologies.  
+💻 Currently focused on backend development.  
+📚 In my free time, I enjoy reading tech blogs and contributing to **Aarambha**, a finance learning mobile application.  
 
 ---
 
-### 💻 My Tech Stack
-
-Here are some of the technologies I've been working with recently:
-
-| Backend         | Frontend        | Databases      | Tools & Platforms         |
-| --------------- | --------------- | -------------- | ------------------------- |
-| Node.js         | React           | MongoDB        | Git & GitHub              |
-| Express.js      | Next.js         | MySQL          | Docker                    |
-| Java            | TypeScript      | Prisma         | Postman                   |
-| JWT             | Tailwind CSS    | Firebase       | Vercel & Render           |
+## 🌐 Connect with Me  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vvssgowtham)  
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/vvssgowtham)  
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vvss_gowtham)  
 
 ---
 
-### 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/vvssgowtham" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="vvssgowtham"/></a>
-  <a href="https://instagram.com/vvss.gowtham" target="blank"><img align="center" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="vvss_gowtham"/></a>
-  <a href="https://x.com/vvssgowtham" target="blank"><img align="center" src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="vvssgowtham"/></a>
-</p>
+## 🧠 About My Work  
+- Started as a backend developer, working on REST APIs and integrations.  
+- I like exploring system design, cloud deployment, and automation tools.  
+- Open to collaborations and learning from real-world projects.  
 
 ---
 
-### 📊 My GitHub Stats
+## 📊 GitHub Stats  
+![](https://github-readme-stats.vercel.app/api?username=vvssgowtham&show_icons=true&theme=radical&hide_border=true)  
+![](https://github-readme-streak-stats.herokuapp.com/?user=vvssgowtham&theme=radical&hide_border=true)  
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vvssgowtham&theme=radical&hide_border=false&include_all_commits=true&count_private=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vvssgowtham&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
+---
+
+### 💬 Quote I Like  
+> “Programs must be written for people to read, and only incidentally for machines to execute.” – Harold Abelson  
+
+---
+
+[![](https://visitcount.itsvg.in/api?id=vvssgowtham&icon=0&color=0)](https://visitcount.itsvg.in)
