@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gowtham Korupolu  
 
-🎯 **Aspiring Software Developer** passionate about building reliable backend systems and exploring new technologies.  
+🎯 **Software Developer** passionate about building reliable backend systems and exploring new technologies.  
 💻 Currently focused on backend development.  
 📚 In my free time, I enjoy reading tech blogs and contributing to **Aarambha**, a finance learning mobile application.  
 
