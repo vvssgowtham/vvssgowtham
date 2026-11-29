@@ -1,61 +1,122 @@
-# 👋 Hi, I'm Gowtham Korupolu
+<div align="center">
 
-🎯 **Full-Stack Software Developer** — I ship across backend, mobile and web, in small reviewed PRs.
-🏦 Building **[Aarambha](https://www.aarambha-invest.com/)**, a finance learning app: Fastify backend, React Native app and web checkout.
-🤖 On the side I build AI-powered tools: resume generation with RAG, and a video editor that runs in the browser.
+# Gowtham Korupolu
 
-🌐 **Portfolio:** [portfolio.vvssgowtham.dev](https://portfolio.vvssgowtham.dev/)
+**Full-Stack Software Developer** · Backend · Mobile · Web · AI tools
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white)](https://portfolio.vvssgowtham.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vvssgowtham)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/vvssgowtham)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vvss_gowtham)
+<a href="https://portfolio.vvssgowtham.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/vvssgowtham"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/vvssgowtham"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/vvss_gowtham"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
----
-
-## 🏦 What I work on at Aarambha
-**200+ merged PRs since January 2025**, across three codebases:
-
-- **Backend** (Fastify, MongoDB, Cloud Run): I set up the initial Fastify project, JWT auth, the risk-profile scoring engine, learning progress tracking, a translations domain, external transactions reporting, and Cloud Run monitoring and alerts.
-- **Mobile app** (React Native, MobX-State-Tree): interactive lesson templates with tests, multi-region currency and locale support, i18n backed by translations from the backend, subscription expiry handling, Google Play External Content Links, sound effects, and streak and stars rewards.
-- **Web** (React, Vite, Tailwind): recurring subscription checkout, and CI that deploys to Cloudflare Pages.
+</div>
 
 ---
 
-## 🚀 Featured Projects
-| Project | What it does | Built with |
-|---|---|---|
-| [**CommitCV**](https://github.com/vvssgowtham/commitcv) · [live](https://commitcv-eta.vercel.app) | Tailored, ATS-friendly resumes built only from your profile and GitHub work. It indexes your repos' code (RAG) to match jobs and write grounded bullet points. | Next.js, Postgres + pgvector, Drizzle, Better Auth, AI SDK (Groq), Workers AI embeddings |
-| [**mini-cut**](https://github.com/vvssgowtham/mini-cut) · [live](https://mini-cut-theta.vercel.app) | Video editor that runs in the browser, with a canvas timeline, waveforms and silence detection, offline support, and an AI agent that turns natural-language requests into edits you review before applying. | React, TypeScript, Web Workers, OPFS, ffmpeg.wasm, Claude / Gemini |
-| [**pdfChat**](https://github.com/vvssgowtham/pdfChat-backend) | Chat with your PDFs. [backend](https://github.com/vvssgowtham/pdfChat-backend) · [frontend](https://github.com/vvssgowtham/pdfChat-frontend) | TypeScript, Docker, Google Cloud Build, Jest, GitHub Actions |
+## About
 
-Freelance work includes payment integration with PayU, coupons, and subscription feature gating for a CRM, plus dashboards for a freelancer platform.
+I build products end to end: APIs and data models, mobile and web interfaces, and the pipelines that deploy them.
+Right now I'm building **[Aarambha](https://www.aarambha-invest.com/)**, a finance learning app, and on the side I make AI-powered developer tools.
 
----
-
-## 🛠️ Tech Stack
-**Languages:** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-**Backend:** ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000?logo=fastify&logoColor=white) ![Express](https://img.shields.io/badge/Express-000?logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-
-**Frontend & Mobile:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-
-**Cloud & DevOps:** ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-
-**AI & Testing:** ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+- 🏦 **210+ merged PRs** across product, backend and side projects
+- 🤖 Interested in RAG, AI agents and tools that run in the browser
+- ⚙️ I work in small reviewed PRs, write tests alongside features, and handle deployment myself
 
 ---
 
-## ⚙️ How I work
-- **Small, focused PRs** with conventional commits (`feat`, `fix`, `refactor`). Each PR makes one change and gets reviewed.
-- **Tests ship with features**: unit and snapshot tests for UI templates, and Vitest and Jest for services.
-- **I own deployment end to end**: Docker, Cloud Build, Cloud Run, Cloudflare Pages and Vercel, plus monitoring once it's live.
+## Experience
+
+### Aarambha — Finance learning app
+<sub>January 2025 – present · Fastify · MongoDB · React Native · MobX-State-Tree · Google Cloud Run · Cloudflare</sub>
+
+| Area | What I built |
+|---|---|
+| **Backend** | Set up the initial Fastify project, JWT auth, risk-profile scoring engine, learning progress tracking, translations domain, external transactions reporting, Cloud Run monitoring and alerts |
+| **Mobile** | Interactive lesson templates with tests, multi-region currency and locale, i18n served from the backend, subscription expiry, Google Play External Content Links, streak and stars rewards |
+| **Web** | Recurring subscription checkout, and CI that deploys to Cloudflare Pages |
+
+### Freelance
+<sub>Payments · SaaS dashboards</sub>
+
+PayU payment integration, coupons and subscription feature gating for a CRM, plus dashboards for a freelancer platform.
 
 ---
 
-## 📊 GitHub Stats
-![GitHub Streak](https://streak-stats.demolab.com/?user=vvssgowtham&theme=radical&hide_border=true)
+## Featured Projects
 
-> "Programs must be written for people to read, and only incidentally for machines to execute." – Harold Abelson
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[![](https://visitcount.itsvg.in/api?id=vvssgowtham&icon=0&color=0)](https://visitcount.itsvg.in)
+### [CommitCV](https://github.com/vvssgowtham/commitcv)
+Tailored, ATS-friendly resumes built only from your profile and GitHub work. It indexes your repos' code (RAG) to match jobs and write grounded bullet points.
+
+<sub>Next.js · Postgres + pgvector · Drizzle · Better Auth · Groq · Workers AI</sub>
+
+[Live demo →](https://commitcv-eta.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### [mini-cut](https://github.com/vvssgowtham/mini-cut)
+Video editor that runs in the browser: canvas timeline, waveforms, silence detection, offline support, and an AI agent that turns plain-language requests into edits you review before applying.
+
+<sub>React · TypeScript · Web Workers · OPFS · ffmpeg.wasm · Claude / Gemini</sub>
+
+[Live demo →](https://mini-cut-theta.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [pdfChat](https://github.com/vvssgowtham/pdfChat-backend)
+Chat with your PDFs. Containerised backend with a CI/CD pipeline.
+
+<sub>TypeScript · Docker · Google Cloud Build · Jest · GitHub Actions</sub>
+
+[Backend](https://github.com/vvssgowtham/pdfChat-backend) · [Frontend](https://github.com/vvssgowtham/pdfChat-frontend)
+
+</td>
+<td width="50%" valign="top">
+
+### [Portfolio](https://github.com/vvssgowtham/SDEPortfolio)
+My personal site: a minimal design built with Next.js and Tailwind 4.
+
+<sub>Next.js · TypeScript · Tailwind CSS</sub>
+
+[Visit →](https://portfolio.vvssgowtham.dev/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js" height="40" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" height="40" /> |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" height="40" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=gcp,docker,cloudflare,vercel,githubactions" height="40" /> |
+| **Testing** | <img src="https://skillicons.dev/icons?i=vitest,jest" height="40" /> |
+
+<sub>Also: Fastify, React Native, MobX-State-Tree, Drizzle, AI SDK, Claude and Gemini APIs</sub>
+
+---
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=vvssgowtham&theme=radical&hide_border=true" alt="GitHub streak" />
+
+<br /><br />
+
+<i>"Programs must be written for people to read, and only incidentally for machines to execute." — Harold Abelson</i>
+
+<br /><br />
+
+<img src="https://visitcount.itsvg.in/api?id=vvssgowtham&icon=0&color=0" alt="Visitors" />
+
+</div>
